@@ -43,3 +43,11 @@ Enviar https://www.asesoriasrso.cl/sitemap.xml en Search Console e inspeccionar 
 Revisar semanalmente consultas, impresiones, clics y páginas, junto con conversaciones y oportunidades según MEDICION-COMERCIAL.md. Vercel Analytics está habilitado; no se añadieron eventos personalizados de pago.
 
 Referencias: [canonical](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls), [Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start/), [Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals), [funciones de IA](https://developers.google.com/search/docs/appearance/ai-features).
+
+## Resultado de publicación y Google
+
+Commit de implementación c58c0cd desplegado correctamente en Vercel. Comprobación HTTP en producción: ocho páginas correctas, con canonical www coherente, enlaces y fragmentos válidos, robots y sitemap accesibles, imagen social PNG 1200x630 y ruta inexistente 404.
+
+Search Console aceptó el sitemap con estado Correcto y ocho páginas descubiertas. La portada conservaba un rastreo del 17 de noviembre con redirección antigua; la prueba en vivo del 2 de diciembre confirmó que ahora está disponible para Google y se puede indexar. Solicitudes de indexación aceptadas para portada y servicio ERP. Las páginas de servicios inspeccionadas estaban descubiertas sin indexar: no presentar la solicitud como indexación efectiva.
+
+Lighthouse tras publicar: SEO técnico 100 y accesibilidad 100. Rendimiento móvil variable: 73 en una ejecución concurrente y 100 en la repetición sin otras operaciones de navegador (LCP 1,5 s, TBT 0 ms, CLS 0). Local de producción: 96, LCP 0,9 s, TBT 230 ms, CLS 0. No deducir una mejora porcentual estable de estas mediciones; vigilar experiencia real cuando Search Console reúna datos.

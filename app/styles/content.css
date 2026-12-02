@@ -130,7 +130,8 @@
 .first-step-list{margin:0;padding-left:24px;display:grid;gap:24px}
 .first-step-list li{padding-left:10px;line-height:1.8}
 .first-step-list h3{font-size:1.2rem;margin-bottom:8px}
-.first-step-list p{color:#656777}
+.first-step-list p{color:#555767}
+.first-step-grid>div>p:not(.eyebrow){color:#555767}
 .walkthrough-grid{list-style:decimal-leading-zero;margin:36px 0 0;padding-left:28px;gap:36px}
 .walkthrough-grid li{padding-left:4px}
 .case-decision{margin-top:36px;padding:26px;border-left:3px solid var(--violet);background:#eeebf5}

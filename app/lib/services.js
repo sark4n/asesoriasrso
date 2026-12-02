@@ -22,7 +22,7 @@ export const services = [
     contact: 'Hola RSO, necesito evaluar un desarrollo de software a medida para mi empresa.',
   },
   {
-    slug: 'erp-personalizado', title: 'ERP personalizado para empresas en Chile', shortTitle: 'ERP personalizados',
+    slug: 'erp-personalizado', title: 'ERP a medida para pymes en Chile', shortTitle: 'ERP personalizados',
     description: 'Diseño y desarrollo de ERP personalizados para empresas en Chile. Conecta ventas, inventario y producción según tu operación, con implementación por etapas.',
     eyebrow: 'UNA VISIÓN CONECTADA DE TU OPERACIÓN',
     lead: 'Un ERP debe acompañar tus procesos y dar claridad a las personas que toman decisiones.',
@@ -43,6 +43,12 @@ export const services = [
     ],
     contact: 'Hola RSO, quiero conversar sobre un ERP personalizado para nuestra operación.',
     project: 'erp-fabrica-puertas',
+    useCase: {
+      title: 'Control de producción e inventario para una pyme industrial',
+      text: 'Si fabricas por pedido, el problema puede estar entre la cotización y la entrega: materiales por confirmar, órdenes de trabajo dispersas y estados que dependen de preguntar en planta. Evaluamos un sistema de gestión que conecte esas etapas, con las reglas y permisos que tu operación necesita.',
+      question: '¿Conviene reemplazar las planillas de una vez?',
+      answer: 'Podemos comenzar por un recorrido concreto, como registrar una cotización y consultar el estado de su trabajo. Antes de migrar, definimos qué datos conservar, quién valida los saldos y cómo comprobar el funcionamiento de esa primera etapa.',
+    },
   },
   {
     slug: 'integraciones-automatizacion', title: 'Integración de sistemas y automatización en Chile', shortTitle: 'Integraciones y automatización',

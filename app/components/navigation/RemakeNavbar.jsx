@@ -20,9 +20,10 @@ export default function RemakeNavbar({ home = true }) {
   useEffect(() => {
     let frame;
     const update = () => {
-      setScrolled(!home || window.scrollY > 88);
+      const isScrolled = !home || window.scrollY > 88;
       const ids = ['inicio', 'enfoque', 'soluciones', 'proceso', 'contacto'];
       const current = ids.filter(id => document.getElementById(id)?.getBoundingClientRect().top <= 170).pop();
+      setScrolled(isScrolled);
       setActive(home ? (current || 'inicio') : '');
     };
     const onScroll = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(update); };

@@ -1,54 +1,45 @@
-# SEO y descubrimiento de RSO
+# SEO y captación de RSO
 
-## Implementación local
+## Estado al 2 de diciembre de 2026
 
-- Inicio, cuatro páginas de servicios, índice de proyectos y dos casos: ocho URLs con contenido prerenderizado.
-- Títulos y descripciones específicos, canonical absoluto al dominio de producción, Open Graph y Twitter Cards.
-- Imagen social PNG 1200×630 generada en /og; logo público SVG para identidad empresarial.
-- /sitemap.xml con las ocho páginas; no se fabrican fechas de última modificación ni prioridades.
-- /robots.txt permite rastreo general y OAI-SearchBot. No se cambió por separado la política de entrenamiento.
-- JSON-LD: Organization y WebSite; Service y BreadcrumbList en servicios; CollectionPage e ItemList en proyectos; WebPage y BreadcrumbList en casos. Sin opiniones, calificaciones, direcciones o resultados inventados.
-- Navegación enlazada entre inicio, servicios, proyectos y contacto por WhatsApp.
-- Vistas previas de Vercel marcadas noindex mediante X-Robots-Tag cuando VERCEL_ENV=preview. La indexación efectiva se valida después de publicar.
+El dominio principal es https://www.asesoriasrso.cl. Vercel redirige el dominio sin www al principal. SITE_URL concentra canonical, sitemap, Open Graph e identidad JSON-LD para coincidir con ese destino. DNS administrado en Vercel; Search Console verificado mediante TXT en la cuenta Google confirmada por el propietario. No eliminar ese registro mientras sea el método de verificación.
 
-## Evidencia del portafolio
+Ocho páginas prerenderizadas: inicio, cuatro servicios, índice de proyectos y dos casos. Un h1, descripción, canonical y contenido en HTML por página. Sitemap sin fechas inventadas. Robots permite rastreo general y OAI-SearchBot. Previews VERCEL_ENV=preview tienen X-Robots-Tag: noindex.
 
-ERP industrial: revisión autorizada y de solo consulta de la aplicación proporcionada por el propietario. Confirmados módulos de clientes, cotizaciones, ventas, inventario, productos, compras, proveedores, órdenes de compra, notas de trabajo, programación, control por escaneo, despachos y reportes. El caso público describe funciones y mantiene anónima la empresa. No se guardaron capturas internas, credenciales ni registros de operación en el repositorio. Sesión cerrada tras la consulta.
+JSON-LD: Organization, WebSite, Service, BreadcrumbList, CollectionPage, ItemList y WebPage según la página. Sin calificaciones, direcciones o resultados comerciales inventados. Permitir rastreo no garantiza indexación ni recomendaciones de asistentes.
 
-Sarkan Vault: contexto autorizado de los chats «Continuar proyecto Sarkan Vault», «Publica la beta.36 como prerelease» y «Evaluación de Sarkan Vault». Se distingue como proyecto propio en evolución. Descripción de biblioteca, aplicación de escritorio, emuladores, interfaz, carga de recursos y trabajo en actualizaciones. No se atribuyen usuarios, métricas o resultados empresariales.
+## Intenciones comerciales
 
-Sitios web: experiencia indicada por el propietario. Pendiente seleccionar sitios y confirmar enlaces y material que se pueda mostrar antes de agregar casos individuales.
+| Intención | Página | Contenido que responde |
+| --- | --- | --- |
+| Software a medida para empresas en Chile | /servicios/software-a-medida | Alternativas, alcance y caso Sarkan Vault |
+| ERP a medida para pymes en Chile | /servicios/erp-personalizado | Producción por pedido, inventario, migración y caso industrial |
+| Integración de sistemas y automatización en Chile | /servicios/integraciones-automatizacion | APIs, duplicados, recuperación y costos de terceros |
+| Inteligencia artificial para empresas en Chile | /servicios/inteligencia-artificial | Documentos, validación humana y costos de uso |
+| Software para control de producción | Servicio ERP y caso de fábrica | Recorrido funcional y capturas de cotización y reportes |
 
-## Validación local
+Investigación cualitativa, sin estimaciones de volumen: [ColellaSoft](https://www.colellasoft.cl/servicios), [Digital Manager](https://www.digitalmanager.cl/sistemas-de-gestion), [COBAGU](https://cobagu.cl/) y [UPG](https://www.upg.cl/). No son posiciones ni demanda medidas. Mantener una página sólida por servicio; evitar duplicados por comuna o variaciones de palabras clave.
 
-Compilación de producción. Prueba HTTP de las ocho páginas: 200, un h1, canonical individual, descripción, og:url y JSON-LD válido. Sitemap completo, enlaces internos y fragmentos resueltos, imagen social PNG con dimensiones correctas y servicio inexistente devuelve 404. Matriz de revisión DOM: ocho páginas a 320, 768 y 1280 px, sin desbordamientos o recorte en los bloques revisados. Recorrido visual de servicio ERP y portafolio; sin errores de consola observados.
+## Evidencia
 
-Estas pruebas no equivalen a indexación real ni a validación por Search Console o Rich Results Test.
+ERP: revisión autorizada de la aplicación y sus módulos, empresa anónima. Capturas reales de reportes y formulario vacío sin datos comerciales. El recorrido describe áreas funcionales; no afirma automatización integral ni productividad medida.
 
-## Pendiente al publicar
+Sarkan Vault: proyecto propio para Windows en beta. Descripción del desarrollador y capturas reales de la aplicación local. Distinguir integración propia de motores de terceros; compatibilidad depende de cada sistema. No atribuir usuarios o ventas.
 
-1. Revisar con el propietario las descripciones y el alcance publicable de los proyectos.
-2. Revisar dependencias para producción y publicar el remake en Vercel.
-3. Conectar asesoriasrso.cl al despliegue correcto: el sitio público actual está en Netlify.
-4. Verificar dominio en Google Search Console y Bing Webmaster Tools; enviar sitemap e inspeccionar páginas. Requiere acceso del propietario y DNS según el método elegido.
-5. Comprobar respuestas, canonical, noindex, datos estructurados y redirecciones en el dominio final. Revisar páginas existentes antes de reemplazarlas.
-6. Acordar e implementar analítica. Separar clic hacia WhatsApp, consulta preparada, conversación recibida y negocio cerrado. Actualmente no se instalaron servicios de medición ni se envían datos a terceros desde la web salvo la navegación a WhatsApp que decide el visitante.
-7. Medir rendimiento en producción y consultas comerciales reales; ajustar contenido según evidencia.
+Cada caso explica qué material respalda la descripción. Pendiente para ampliar autoridad externa: elegir sitios web que se puedan enlazar, obtener autorización para testimonios y medir resultados comparables. No contactar clientes ni publicar su identidad sin autorización.
 
-## Fuentes oficiales consultadas
+## Rendimiento y comprobaciones
 
-- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
-- https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
-- https://developers.google.com/search/docs/appearance/structured-data/organization
-- https://developers.openai.com/api/docs/bots
-- https://nextjs.org/docs/13/app/api-reference/file-conventions/metadata/robots
-- https://nextjs.org/docs/13/app/api-reference/file-conventions/metadata/sitemap
-- https://nextjs.org/docs/13/app/api-reference/functions/image-response
+Lighthouse móvil inicial en producción: rendimiento 76, accesibilidad 97 y SEO técnico 100; LCP 1,0 s, TBT 1.170 ms y CLS 0. Medición puntual de laboratorio, no datos de visitantes ni nota de posicionamiento.
 
-La accesibilidad al rastreo, los datos estructurados y el contenido útil no garantizan posiciones ni recomendaciones de una IA. No se incorporó llms.txt como requisito de Google.
+Cambios: contraste del primer paso, lecturas de posiciones antes de actualizar el navbar y trazos SVG estáticos en móvil para evitar repintados continuos. Se conservan las animaciones de desplazamiento y el diseño de escritorio.
 
-## Ampliación de Sarkan Vault
+Build y prueba HTTP de ocho páginas: canonical, Open Graph, un h1, JSON-LD, enlaces y fragmentos, sitemap, robots, imágenes y 404. Repetir Lighthouse en producción tras desplegar. Usar Search Console para Core Web Vitals reales cuando haya datos suficientes.
 
-El propietario proporcionó un resumen detallado del proyecto. Se actualizó la tarjeta compartida de inicio/portafolio y el caso individual para Windows: biblioteca visual, mando/overlay, ciclo de ejecución y remapeo en motores compatibles, perfiles y hasta cuatro jugadores compatibles, preparación y recuperación, descargas, actualización beta e integridad. Se añadieron arquitectura (Electron, React, TypeScript y componentes nativos de Windows), estado y límites de compatibilidad. Las afirmaciones se atribuyen a la descripción del propietario; no equivalen a una auditoría funcional nueva del programa.
+## Seguimiento
 
-Se buscaron capturas existentes en el proyecto local: no se identificaron imágenes de biblioteca, fichas u overlay listas para publicar entre los archivos revisados. No se reutilizaron carátulas de pruebas ni se generaron capturas ficticias. Pendiente seleccionar capturas reales y revisar su contenido antes de incorporarlas.
+Enviar https://www.asesoriasrso.cl/sitemap.xml en Search Console e inspeccionar inicio y servicios. Solicitar indexación no garantiza inclusión ni plazos; los informes nuevos requieren procesamiento.
+
+Revisar semanalmente consultas, impresiones, clics y páginas, junto con conversaciones y oportunidades según MEDICION-COMERCIAL.md. Vercel Analytics está habilitado; no se añadieron eventos personalizados de pago.
+
+Referencias: [canonical](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls), [Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start/), [Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals), [funciones de IA](https://developers.google.com/search/docs/appearance/ai-features).

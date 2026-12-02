@@ -152,3 +152,6 @@ main .prepared-message .button{max-width:100%;white-space:normal}
  main .hero .hero-layout{flex:1}
  main .hero-bottom{flex-shrink:0}
 }
+
+/* En pantallas pequeñas evitamos repintar trazos SVG en cada fotograma. */
+@media(max-width:740px){.connection-lines .flow-line{animation:none;stroke-dasharray:none}}

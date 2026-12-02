@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://asesoriasrso.cl';
+export const SITE_URL = 'https://www.asesoriasrso.cl';
 export const SITE_NAME = 'Asesorías RSO';
 export const SERVICE_LINKS = [
   { slug: 'software-a-medida', label: 'Software a medida', interest: 'Software y ERP a medida' },

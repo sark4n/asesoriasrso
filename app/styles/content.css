@@ -112,3 +112,29 @@
 .project-card-image{aspect-ratio:16/9;padding:14px;background:linear-gradient(135deg,#272339,#111827)}
 .project-card-image img{border-radius:4px}
 @media(max-width:900px){.featured-case-grid{grid-template-columns:minmax(0,1fr);gap:30px}.featured-case figure{max-width:680px;width:100%;margin-inline:auto}}
+
+/* Condiciones de entrega y primera etapa comercial. */
+.delivery-section{background:#f8f9fc;scroll-margin-top:110px}
+.delivery-grid,.walkthrough-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.delivery-grid article{border-top:1px solid #d8d1e7;padding-top:22px;min-width:0}
+.delivery-number{font-size:.8rem;color:#74618f}
+.delivery-grid h3,.walkthrough-grid h3{font-size:1.2rem;line-height:1.4;margin:16px 0 12px}
+.delivery-grid p,.walkthrough-grid p{font-size:1rem;line-height:1.8;color:#656777}
+.acceptance-example{margin-top:30px;border:1px solid #d8d1e7;border-radius:6px;padding:20px}
+.acceptance-example summary{cursor:pointer;font-weight:500;line-height:1.6}
+.acceptance-example p{color:#656777;line-height:1.8;margin-top:15px;max-width:900px}
+.first-step{background:#e9e4f7}
+.first-step-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+.first-step h2,.case-walkthrough h2{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.18}
+.first-step-grid>div>p:not(.eyebrow){color:#656777;line-height:1.8;margin:24px 0}
+.first-step-list{margin:0;padding-left:24px;display:grid;gap:24px}
+.first-step-list li{padding-left:10px;line-height:1.8}
+.first-step-list h3{font-size:1.2rem;margin-bottom:8px}
+.first-step-list p{color:#656777}
+.walkthrough-grid{list-style:decimal-leading-zero;margin:36px 0 0;padding-left:28px;gap:36px}
+.walkthrough-grid li{padding-left:4px}
+.case-decision{margin-top:36px;padding:26px;border-left:3px solid var(--violet);background:#eeebf5}
+.case-decision h3{font-size:1.3rem;margin-bottom:12px}
+.case-decision p{color:#656777;line-height:1.8;max-width:900px}
+@media(max-width:1000px){.delivery-grid,.walkthrough-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:740px){.delivery-grid,.walkthrough-grid,.first-step-grid{grid-template-columns:minmax(0,1fr)}.first-step-grid{gap:32px}.acceptance-example{padding:18px}.case-decision{padding:20px}.first-step .button{max-width:100%;white-space:normal}}

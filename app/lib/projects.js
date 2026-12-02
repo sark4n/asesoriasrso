@@ -14,6 +14,14 @@ export const projects = [
       ['Seguimiento operativo', 'Despachos y reportes como parte del recorrido de la operación.'],
     ],
     flow: ['Cotizaciones y ventas', 'Programación y producción', 'Despachos y reportes'],
+    walkthrough: [
+      ['Cotizaciones y ventas', 'El área comercial registra clientes, cotizaciones y ventas. El formulario de cotización reúne cliente, proyecto u obra y productos.'],
+      ['Materiales y compras', 'Inventario, productos y abastecimiento tienen módulos propios para consultar y gestionar esa parte de la operación.'],
+      ['Trabajo en fábrica', 'Las notas de trabajo, la programación y el control de producción representan las tareas y etapas de fabricación. El proyecto incluye registro de avance por escaneo.'],
+      ['Despachos y análisis', 'El sistema incorpora despachos y un centro de reportes para consultar distintas áreas del negocio.'],
+    ],
+    designDecision: 'La estructura distingue las tareas comerciales, el abastecimiento y el trabajo de fábrica. El control por escaneo responde a una interacción concreta de producción: registrar el avance sin depender únicamente de formularios administrativos.',
+
     lessonTitle: 'La herramienta sigue el recorrido de la fábrica.',
     lesson: 'Lo que distingue a este proyecto es la relación entre las funciones comerciales y las tareas de producción. El control por escaneo es un ejemplo concreto de cómo una interfaz puede responder a una forma de trabajo industrial. La experiencia permite conversar sobre etapas, roles e información necesaria para diseñar otros sistemas operativos a medida.',
     scopeNote: 'Presentamos las funciones del proyecto sin exponer registros, montos, clientes ni accesos de la empresa. Las mejoras de productividad requieren una medición específica y no se afirman aquí.',

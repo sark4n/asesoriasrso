@@ -2,11 +2,11 @@
 // No incluir accesos, datos de operación ni métricas sin respaldo.
 export const projects = [
   {
-    slug: 'erp-fabrica-puertas', id: 'erp-fabrica-puertas', label: 'DESARROLLO PARA UNA OPERACIÓN INDUSTRIAL',
+    slug: 'erp-fabrica-puertas', id: 'erp-fabrica-puertas', label: 'EXPERIENCIA DE IMPLEMENTACIÓN · ERP EN USO',
     title: 'ERP a medida para una fábrica de puertas', shortTitle: 'De la cotización a la producción.',
-    description: 'Un proyecto de ERP para fabricación de puertas con módulos comerciales, inventario, compras, programación, producción y despachos.',
-    summary: 'Una plataforma de gestión que reúne el recorrido comercial y operativo de una fábrica de puertas, con herramientas específicas para el seguimiento de producción.',
-    context: 'La fabricación de puertas involucra información comercial, materiales, compras y distintas etapas de trabajo. Este proyecto reúne esas áreas en una aplicación web de gestión, con módulos organizados según las tareas de la empresa.',
+    description: 'ERP a medida implementado y en uso en una fábrica de puertas: cotizaciones, inventario, compras, producción y despachos. Conoce el caso y sus pantallas.',
+    summary: 'ERP implementado y utilizado actualmente en una fábrica de puertas. Reúne gestión comercial, materiales y producción, y cumple un papel clave en el funcionamiento de la empresa.',
+    context: 'Este ERP fue desarrollado e implementado por quien está detrás de RSO para la fábrica donde trabaja. Conocer la operación desde dentro permitió organizar el sistema alrededor de las tareas comerciales, los materiales y las etapas de producción. Hoy continúa en uso y es una pieza clave del funcionamiento de la empresa. Esta experiencia de desarrollo e implementación forma parte de la trayectoria de quien impulsa RSO.',
     implemented: [
       ['Gestión comercial', 'Clientes, cotizaciones y ventas dentro del sistema de gestión.'],
       ['Materiales y abastecimiento', 'Inventario, productos, proveedores, compras y órdenes de compra.'],
@@ -32,15 +32,15 @@ export const projects = [
       { src: '/proyectos/erp-reportes.webp', width: 1009, height: 712, alt: 'Centro de informes del ERP industrial con opciones de análisis financiero', caption: 'Centro de reportes para consultar distintas áreas de la operación.' },
       { src: '/proyectos/erp-cotizacion.webp', width: 1009, height: 712, alt: 'Formulario del ERP para crear una cotización con cliente, obra y productos', caption: 'Creación de cotizaciones. Formulario sin completar para proteger los datos de la empresa.' },
     ],
-    kind: 'Cliente · ERP industrial',
+    kind: 'En operación · ERP industrial',
   },
   {
-    slug: 'sarkan-vault', id: 'sarkan-vault', label: 'PROYECTO PROPIO DE SOFTWARE',
+    slug: 'sarkan-vault', id: 'sarkan-vault', label: 'PRODUCTO PROPIO · APLICACIÓN PARA WINDOWS',
     title: 'Sarkan Vault: una experiencia de videojuegos con ingeniería propia', shortTitle: 'De elegir un juego a disfrutarlo.',
     seoTitle: 'Sarkan Vault: software para Windows e integración nativa',
     description: 'Sarkan Vault, proyecto propio para Windows: biblioteca de videojuegos, navegación con mando, integración nativa, perfiles y actualizaciones. Conoce su ingeniería.',
     summary: 'Aplicación para Windows que unifica bibliotecas de videojuegos en una experiencia visual pensada para jugar con mando. Integra perfiles, controles, descargas y actualizaciones.',
-    context: 'Entre elegir un juego y comenzar a jugar intervienen archivos, metadatos, motores de emulación, perfiles y dispositivos. Sarkan Vault coordina esas piezas desde una misma interfaz para hacer más accesible y consistente la experiencia. Es un proyecto propio de software que reúne gestión de biblioteca, preparación de componentes y funciones disponibles durante la partida.',
+    context: 'Entre elegir un juego y comenzar a jugar intervienen archivos, metadatos, motores de emulación, perfiles y dispositivos. Sarkan Vault coordina esas piezas desde una misma interfaz para hacer más accesible y consistente la experiencia. Nació como un proyecto personal para reunir distintas consolas y bibliotecas en un centro de entretenimiento. Su desarrollo reúne gestión de biblioteca, preparación de componentes y funciones disponibles durante la partida.',
     implemented: [
       ['Biblioteca unificada y visual', 'Juegos de distintas consolas con carátulas, fichas, búsqueda, favoritos, actividad reciente y agrupación de contenido relacionado.'],
       ['Una experiencia pensada para el mando', 'Navegación de la interfaz y acceso a funciones durante la partida desde un overlay propio, con controles adaptados a las capacidades de cada motor.'],

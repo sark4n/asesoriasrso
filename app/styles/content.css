@@ -166,3 +166,9 @@
 .industrial-next-step .button{flex-shrink:0}
 @media(max-width:900px){.industrial-next-step{align-items:flex-start;flex-direction:column}.industrial-facts{gap:24px}}
 @media(max-width:740px){.industrial-facts{grid-template-columns:minmax(0,1fr)}.case-tour-link{margin-left:0;display:flex;width:fit-content}.industrial-tour-steps summary{padding:18px;font-size:1rem;gap:12px}.tour-step-content{padding:0 14px 18px}.industrial-next-step .button{white-space:normal;max-width:100%}}
+.contact-email{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;color:#d4c4f3;font-size:.9375rem;line-height:1.6;overflow-wrap:anywhere}
+.contact-email svg{flex-shrink:0;font-size:1.2rem}
+.contact-email:hover{color:var(--lime)}
+.home-contact-email{justify-content:flex-start;margin-top:20px}
+.footer-bottom a[href^="mailto:"]{overflow-wrap:anywhere}
+@media(max-width:740px){.contact-email{font-size:.875rem}.content-contact>.container>div:last-child{max-width:100%}}

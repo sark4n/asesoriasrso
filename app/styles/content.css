@@ -139,3 +139,30 @@
 .case-decision p{color:#656777;line-height:1.8;max-width:900px}
 @media(max-width:1000px){.delivery-grid,.walkthrough-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:740px){.delivery-grid,.walkthrough-grid,.first-step-grid{grid-template-columns:minmax(0,1fr)}.first-step-grid{gap:32px}.acceptance-example{padding:18px}.case-decision{padding:20px}.first-step .button{max-width:100%;white-space:normal}}
+/* Caso industrial: evidencia y recorrido guiado sin JavaScript adicional. */
+.case-tour-link{display:inline-flex;margin:18px 0 0 24px;gap:10px}
+.industrial-challenge{background:#eeebf5}
+.industrial-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin:36px 0 0;border-top:1px solid #cbc4da;padding-top:26px}
+.industrial-facts dt{font-size:1.1rem;font-weight:600;margin-bottom:10px}
+.industrial-facts dd{margin:0;color:#555767;line-height:1.75}
+.industrial-tour-steps{max-width:860px;margin:30px auto 0;display:grid;gap:16px}
+.industrial-tour-steps details{border:1px solid #d0cadc;border-radius:10px;overflow:hidden;background:#fff}
+.industrial-tour-steps summary{display:flex;align-items:center;gap:16px;padding:22px;cursor:pointer;font-weight:600;font-size:1.15rem;list-style:none}
+.industrial-tour-steps summary::-webkit-details-marker{display:none}
+.industrial-tour-steps summary:focus-visible{outline:3px solid #7050b5;outline-offset:-4px}
+.tour-step-number{font-size:.8rem;color:#70528e}
+.tour-toggle{margin-left:auto;font-size:1.5rem;line-height:1}
+.industrial-tour-steps details[open] .tour-toggle{transform:rotate(45deg)}
+.tour-step-content{padding:0 22px 22px}
+.tour-step-content>p{color:#555767;line-height:1.8;margin-bottom:22px}
+.tour-step-content .project-shot{margin:0;border:0;box-shadow:none;background:transparent}
+.industrial-evidence-note{max-width:860px;margin:24px auto 0;color:#656777;font-size:.85rem;line-height:1.8}
+.industrial-fit{background:#eeebf5}
+.industrial-fit .scope-grid{margin-top:32px}
+.industrial-next-step{border-top:1px solid #cbc4da;margin-top:32px;padding-top:28px;display:flex;align-items:center;gap:30px;justify-content:space-between}
+.industrial-next-step>div{max-width:660px}
+.industrial-next-step h3{font-size:1.3rem;line-height:1.4;margin-bottom:10px}
+.industrial-next-step p{color:#555767;line-height:1.8}
+.industrial-next-step .button{flex-shrink:0}
+@media(max-width:900px){.industrial-next-step{align-items:flex-start;flex-direction:column}.industrial-facts{gap:24px}}
+@media(max-width:740px){.industrial-facts{grid-template-columns:minmax(0,1fr)}.case-tour-link{margin-left:0;display:flex;width:fit-content}.industrial-tour-steps summary{padding:18px;font-size:1rem;gap:12px}.tour-step-content{padding:0 14px 18px}.industrial-next-step .button{white-space:normal;max-width:100%}}
